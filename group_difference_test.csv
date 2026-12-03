@@ -1,0 +1,3 @@
+numeric_column,group_column,test,group,count,mean,standard_deviation,test_statistic,degrees_of_freedom,p_value,mean_difference_first_minus_second,mean_difference_ci_95_low,mean_difference_ci_95_high
+radius_mean,diagnosis,Welch's two-sided independent-samples t-test,B,357,12.14652380952381,1.7805116461410393,-22.208797758464527,289.71273805158,1.6844591259582815e-64,-5.316306379155435,-5.787447604188039,-4.845165154122831
+radius_mean,diagnosis,Welch's two-sided independent-samples t-test,M,212,17.462830188679245,3.2039711007793668,-22.208797758464527,289.71273805158,1.6844591259582815e-64,-5.316306379155435,-5.787447604188039,-4.845165154122831

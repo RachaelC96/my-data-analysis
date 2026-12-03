@@ -1,0 +1,2 @@
+target,model,train_rows,test_rows,random_state,accuracy,error_rate,precision_malignant,recall_malignant,f1_malignant,roc_auc,true_benign,false_malignant,false_benign,true_malignant
+diagnosis,scaled logistic regression,455,114,42,0.9649122807017544,0.03508771929824561,0.975,0.9285714285714286,0.9512195121951219,0.996031746031746,71,1,3,39
